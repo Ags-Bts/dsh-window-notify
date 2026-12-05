@@ -1,3 +1,3 @@
 - insert:
     - id: windows-task-notify
-      name: '@local/windows-task-notify'
+      name: 'dsh-window-notify'
