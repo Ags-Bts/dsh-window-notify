@@ -4,6 +4,14 @@
   "type": "module",
   "description": "Shows a Windows notification when DeepSeek finishes a task.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ags-Bts/dsh-window-notify.git"
+  },
+  "homepage": "https://github.com/Ags-Bts/dsh-window-notify#readme",
+  "bugs": {
+    "url": "https://github.com/Ags-Bts/dsh-window-notify/issues"
+  },
   "keywords": [
     "deepseek-harness",
     "dsh-plugin",

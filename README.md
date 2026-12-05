@@ -9,6 +9,8 @@
 - 失败、取消、阻塞或截断的回合不会通知
 - 不额外调用模型，不写入会话记录，不向任何服务器发送数据
 
+> 仓库地址：<https://github.com/Ags-Bts/dsh-window-notify>
+
 > 已在 DeepSeek Harness Desktop `0.2.2-rc.5`（Windows 11）上验证。
 
 ## 安装
@@ -86,6 +88,8 @@ behind another window.
 - Subagent sessions are ignored
 - Failed, cancelled, blocked, and truncated turns do not notify
 - No extra model request, no session writes, no data sent anywhere
+
+> Repository: <https://github.com/Ags-Bts/dsh-window-notify>
 
 > Tested with DeepSeek Harness Desktop `0.2.2-rc.5` on Windows 11.
 
