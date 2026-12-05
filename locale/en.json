@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Windows task notifications",
+    "description": "Shows a Windows notification when DeepSeek finishes a turn, so you know a task is done while the Harness is in the background. Subagent sessions are ignored and no extra model requests are made. Disabling the bundle stops future notifications."
+  }
+}
