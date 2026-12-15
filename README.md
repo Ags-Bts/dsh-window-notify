@@ -9,7 +9,7 @@
 - 失败、取消、阻塞或截断的回合不会通知
 - 不额外调用模型，不写入会话记录，不向任何服务器发送数据
 
-> 已在 DeepSeek Harness Desktop `0.2.2-rc.5`（Windows 11）上验证。
+> 已在 DeepSeek Harness Desktop `0.3.0-rc.2`（Windows 11）上验证；要求 DSH `^0.3.0-rc.2`。
 
 ## 安装
 
@@ -89,7 +89,7 @@ behind another window.
 
 > Repository: <https://github.com/Ags-Bts/dsh-window-notify>
 
-> Tested with DeepSeek Harness Desktop `0.2.2-rc.5` on Windows 11.
+> Tested with DeepSeek Harness Desktop `0.3.0-rc.2` on Windows 11; requires DSH `^0.3.0-rc.2`.
 
 ## Install
 

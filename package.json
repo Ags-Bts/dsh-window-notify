@@ -1,9 +1,12 @@
 {
   "name": "dsh-window-notify",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "type": "module",
   "description": "Shows a Windows notification when DeepSeek finishes a task.",
   "license": "MIT",
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Ags-Bts/dsh-window-notify.git"
